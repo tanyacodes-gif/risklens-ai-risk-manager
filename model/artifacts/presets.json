@@ -1,0 +1,140 @@
+[
+  {
+    "label": "New COD apparel buyer, flash sale",
+    "order": {
+      "category": "Apparel",
+      "payment_method": "COD",
+      "order_value_inr": 1499,
+      "discount_pct": 35,
+      "is_flash_sale": 1,
+      "customer_account_age_days": 10,
+      "is_new_customer": 1,
+      "customer_past_orders": 0,
+      "customer_past_return_rate": 0.4,
+      "size_variant_product": 1,
+      "delivery_days": 9,
+      "delivery_delay_flag": 1,
+      "reviews_checked_before_purchase": 0,
+      "product_rating": 3.2,
+      "num_product_reviews": 5,
+      "price_vs_category_median_z": 1.2
+    },
+    "risk_score": 0.8608,
+    "flagged": true
+  },
+  {
+    "label": "Loyal customer, UPI, books order",
+    "order": {
+      "category": "Books",
+      "payment_method": "UPI",
+      "order_value_inr": 499,
+      "discount_pct": 5,
+      "is_flash_sale": 0,
+      "customer_account_age_days": 900,
+      "is_new_customer": 0,
+      "customer_past_orders": 40,
+      "customer_past_return_rate": 0.02,
+      "size_variant_product": 0,
+      "delivery_days": 3,
+      "delivery_delay_flag": 0,
+      "reviews_checked_before_purchase": 1,
+      "product_rating": 4.6,
+      "num_product_reviews": 800,
+      "price_vs_category_median_z": -0.3
+    },
+    "risk_score": 0.0489,
+    "flagged": false
+  },
+  {
+    "label": "Mid-tier: Electronics, card payment, on-time",
+    "order": {
+      "category": "Electronics",
+      "payment_method": "Card",
+      "order_value_inr": 8999,
+      "discount_pct": 12,
+      "is_flash_sale": 0,
+      "customer_account_age_days": 220,
+      "is_new_customer": 0,
+      "customer_past_orders": 6,
+      "customer_past_return_rate": 0.1,
+      "size_variant_product": 0,
+      "delivery_days": 4,
+      "delivery_delay_flag": 0,
+      "reviews_checked_before_purchase": 1,
+      "product_rating": 4.1,
+      "num_product_reviews": 320,
+      "price_vs_category_median_z": 0.4
+    },
+    "risk_score": 0.0546,
+    "flagged": false
+  },
+  {
+    "label": "Footwear, repeat-returner, COD, late delivery",
+    "order": {
+      "category": "Footwear",
+      "payment_method": "COD",
+      "order_value_inr": 2199,
+      "discount_pct": 25,
+      "is_flash_sale": 1,
+      "customer_account_age_days": 150,
+      "is_new_customer": 0,
+      "customer_past_orders": 8,
+      "customer_past_return_rate": 0.55,
+      "size_variant_product": 1,
+      "delivery_days": 10,
+      "delivery_delay_flag": 1,
+      "reviews_checked_before_purchase": 0,
+      "product_rating": 3.5,
+      "num_product_reviews": 40,
+      "price_vs_category_median_z": 0.9
+    },
+    "risk_score": 0.5514,
+    "flagged": true
+  },
+  {
+    "label": "Beauty product, wallet payment, well-reviewed",
+    "order": {
+      "category": "Beauty",
+      "payment_method": "Wallet",
+      "order_value_inr": 899,
+      "discount_pct": 10,
+      "is_flash_sale": 0,
+      "customer_account_age_days": 500,
+      "is_new_customer": 0,
+      "customer_past_orders": 15,
+      "customer_past_return_rate": 0.05,
+      "size_variant_product": 0,
+      "delivery_days": 3,
+      "delivery_delay_flag": 0,
+      "reviews_checked_before_purchase": 1,
+      "product_rating": 4.5,
+      "num_product_reviews": 600,
+      "price_vs_category_median_z": -0.2
+    },
+    "risk_score": 0.0548,
+    "flagged": false
+  },
+  {
+    "label": "Furniture, high value, new customer, netbanking",
+    "order": {
+      "category": "Furniture",
+      "payment_method": "NetBanking",
+      "order_value_inr": 15999,
+      "discount_pct": 18,
+      "is_flash_sale": 0,
+      "customer_account_age_days": 5,
+      "is_new_customer": 1,
+      "customer_past_orders": 0,
+      "customer_past_return_rate": 0.15,
+      "size_variant_product": 0,
+      "delivery_days": 8,
+      "delivery_delay_flag": 1,
+      "reviews_checked_before_purchase": 0,
+      "product_rating": 3.8,
+      "num_product_reviews": 60,
+      "price_vs_category_median_z": 1.5
+    },
+    "risk_score": 0.161,
+    "flagged": true
+  }
+]
