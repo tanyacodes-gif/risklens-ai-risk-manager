@@ -1,4 +1,7 @@
 # RiskLens — Return-Risk Scorer
+## 🚀 Live Demo
+
+👉 [**Try RiskLens Live**](https://risklens-ai-risk-manager.vercel.app)
 
 **Razorpay AI Buildathon · Track 02: AI Risk Manager**
 
